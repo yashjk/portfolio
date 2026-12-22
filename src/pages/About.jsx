@@ -7,7 +7,6 @@ import {
 // below keep the cards transparent over the animated background.
 import "react-vertical-timeline-component/style.min.css";
 
-import React from "react";
 import { experiences, skills } from "../constants";
 import CTA from "../components/CTA";
 import SectionLabel from "../components/SectionLabel";
@@ -19,7 +18,7 @@ const About = () => {
 				About
 			</p>
 			<h1 className="head-text">
-				Hello, I'm{" "}
+				Hello, I’m{" "}
 				<span className="blue-gradient_text font-semibold drop-shadow">
 					Yash
 				</span>
@@ -27,10 +26,10 @@ const About = () => {
 
 			<div className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
 				<p>
-					Frontend-focused full-stack engineer based in India with 5+ years across
-					React, Next.js, and TypeScript. I build performant, accessible UIs and
-					scalable frontend architecture — from a fintech platform I built from
-					scratch to AI-evaluation benchmarks that challenge frontier LLMs.
+					Full-stack engineer based in Mumbai, India, with 5+ years across AI,
+					fintech, and healthcare. I build React/Next.js interfaces, Python/FastAPI
+					and Node.js services, and PostgreSQL data layers, with experience in MCP
+					integrations, spreadsheet tooling, testing, and production observability.
 				</p>
 			</div>
 
@@ -71,7 +70,7 @@ const About = () => {
 			<div className="pt-20">
 				<SectionLabel number="02">Experience</SectionLabel>
 				<p className="mt-6 max-w-2xl text-slate-300 leading-relaxed">
-					Companies I've worked with, and what I shipped along the way.
+					Companies I’ve worked with, and what I shipped along the way.
 				</p>
 
 				<div className="mt-10 flex">
@@ -113,6 +112,9 @@ const About = () => {
 									>
 										{experience.company_name}
 									</p>
+									{experience.client && (
+										<p className="mt-2 text-sm text-slate-300">{experience.client}</p>
+									)}
 								</div>
 
 								<ul className="my-5 list-disc ml-5 space-y-2">

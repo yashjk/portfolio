@@ -1,9 +1,7 @@
-import { meta, shopify, vineti, bba, automint, theta, agastya, devicekeygen } from "../assets/images";
+import { bba, automint, theta, agastya, devicekeygen } from "../assets/images";
 import {
-	car,
 	contact,
 	css,
-	estate,
 	express,
 	git,
 	github,
@@ -19,7 +17,6 @@ import {
 	redux,
 	sass,
 	snapgram,
-	summiz,
 	tailwindcss,
 	apple,
 	typescript,
@@ -106,62 +103,60 @@ export const skills = [
 export const experiences = [
 	{
 		title: "Software Engineer",
-		company_name: "Vineti",
-		icon: vineti,
-		iconBg: "#accbe1",
-		date: "November 2020 - December 2022",
-		points: [
-			"Implemented complex data visualization features, enhancing data accuracy by 30%.",
-      "Integrated third-party APIs for real-time data syncing, increasing data processing speed by 50%.",
-      "Ensured compliance with healthcare regulations, reducing compliance issues by 25%.",
-      "Conducted performance optimization for large datasets.",
-      "Participated in code reviews, reducing code errors by 20%."
-		],
-	},
-	{
-		title: "Software Engineer and Technical Writer",
-		company_name: "BigBinary Academy",
+		company_name: "BigBinary",
 		icon: bba,
 		iconBg: "#fbc3bc",
-		date: "December 2022 - June 2024",
+		date: "November 2020 - June 2024",
 		points: [
-      "Contributed to the development of the full-stack learning platform https://bigbinaryacademy.com/ -Designed courses, improving student performance by 30%.",
-      "Launched new projects, increasing engagement by 35%.",
-      "Integrated new features, reducing implementation time by 25%.",
-      "Conducted user research to enhance platform usability.",
-      "Tracked student progress using analytics to optimize learning pathways."
+			"Developed React/Next.js healthcare features with Ruby backends for Vineti, including data visualizations and third-party API integrations.",
+			"Built learning modules and student analytics for BigBinary Academy; contributed developer documentation and improved Playwright test reliability.",
 		],
 	},
 	{
-		title: "Senior Frontend Engineer",
+		title: "Senior Software Engineer",
 		company_name: "Automint",
+		client: "Product: Icemint, a device-leasing fintech platform",
 		icon: automint,
 		iconBg: "#ffffff",
 		borderColor: "#b7e4c7",
 		date: "January 2025 - December 2025",
 		points: [
-			"Sole frontend engineer — built the entire platform from scratch in Next.js, React 19, and TypeScript for a device-leasing (Device-as-a-Service) fintech product.",
-			"Architected a Zustand slice-pattern state layer and a reusable library of 50+ components that served as an internal design system.",
-			"Built a multi-step Razorpay payment workflow as a state machine, an eligibility-rules engine, and OTP/JWT authentication.",
-			"Cut initial load time ~40% via SSR, code-splitting, and custom list virtualization for heavy data grids.",
-			"Implemented end-to-end observability (OpenTelemetry + Grafana Faro), CI/CD (GitHub Actions), and ~90% E2E coverage with Playwright.",
+			"Built the Next.js/React/TypeScript frontend and a reusable library of 50+ components, with responsive layouts and Zustand state management.",
+			"Developed persistent multi-step checkout, OTP/JWT authentication, eligibility rules, lease calculators and Razorpay payment-status tracking.",
+			"Implemented distributed tracing with OpenTelemetry and Grafana Faro, structured Pino logs and sourcemaps for production debugging.",
+			"Set up Docker builds, GitHub Actions pipelines and multi-browser Playwright tests for critical user journeys.",
 		],
 	},
 	{
-		title: "Software Engineer — AI Evaluation & Frontend",
-		company_name: "Theta Software",
+		title: "Senior Software Engineer",
+		company_name: "Uplers",
+		client: "Client: Theta Software",
 		icon: theta,
 		iconBg: "#ffffff",
 		borderColor: "#a2d2ff",
 		date: "December 2025 - June 2026",
 		points: [
-			"Authored verifiable software-engineering benchmark tasks on the Harbor eval framework that defeated frontier models (Opus 4.7/4.8, GPT-5.5).",
-			"Built contamination-proof single-container Docker environments with Fail-to-Pass / Pass-to-Pass Playwright tests and an LLM rubric judge.",
-			"Built a Dynamics-365 CRM clone in Next.js + TypeScript with a Recharts visualization suite and Zustand state.",
-			"Engineered an Advanced Report engine (~82 SQL filter builders), billing, and provider-settings modules for a healthcare EMR.",
-			"Root-caused a data-integrity bug that had been inflating benchmark scores.",
+			"Developed a Dynamics 365-style CRM in Next.js, TypeScript and Zustand, including forecasts, interactive charts and editable data tables.",
+			"Built clinical scheduling, billing and reporting features in OpenEMR, connecting PHP/JavaScript interfaces with SQL queries, REST APIs and database migrations.",
+			"Implemented saved report filters, appointment workflows, financial summaries and provider settings across the clinical platform.",
+			"Created AI coding benchmarks with reference solutions, deterministic checks and LLM-based evaluation in reproducible Docker environments.",
 		],
-	}
+	},
+	{
+		title: "Member of Technical Staff",
+		company_name: "Theta Software",
+		icon: theta,
+		iconBg: "#ffffff",
+		borderColor: "#a2d2ff",
+		date: "August 2026 - December 2026",
+		points: [
+			"Built React/TypeScript run-monitoring interfaces with table and graph views, server-side search and paginated APIs for large task libraries.",
+			"Developed Python/FastAPI and PostgreSQL workflow components with immutable inputs, safe worker claims, cancellation and recovery after restarts.",
+			"Built a reusable Excel recalculation engine with a TypeScript API/CLI and native Linux/macOS packages, including formula compatibility and workbook-preservation checks.",
+			"Developed typed MCP tools and workflow skills for workbook inspection, audit and repair planning, with schema validation and controlled draft edits.",
+			"Added synthetic regression suites, spreadsheet correctness checks and Linux validation to strengthen evaluation and release reliability.",
+		],
+	},
 ];
 
 export const socialLinks = [
