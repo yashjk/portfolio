@@ -67,13 +67,15 @@ yarn preview
 yarn lint
 ```
 
-To enable the contact form, add an `.env` with your EmailJS keys:
+## Contact page
 
-```bash
-VITE_APP_EMAILJS_SERVICE_ID=...
-VITE_APP_EMAILJS_TEMPLATE_ID=...
-VITE_APP_EMAILJS_PUBLIC_KEY=...
-```
+The `/contact` page is a static contact card with email, phone, location and the social profiles shared with the footer. Its primary link opens the [contact form on Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScf_LXq_SdecumPYRXGfu8vgf5FqwRVdny17ASHW1L8Tsfmiw/viewform?usp=dialog) in a new tab. The site does not collect or send contact submissions itself.
+
+No EmailJS, reCAPTCHA, Redis, Resend or contact-backend configuration is required. The Google Form URL is defined in `src/pages/Contact.jsx`; social profiles come from `src/constants/index.js`.
+
+**Retire the old EmailJS template/service in EmailJS.** Its public identifiers remain in old deployed JavaScript, so replacing the page alone does not prevent direct calls to the old service. Remove any obsolete EmailJS, reCAPTCHA, Redis or Resend variables from Vercel, then deploy this static version. If you already created dedicated paid resources for the abandoned backend, remove them in their provider dashboards after confirming nothing else uses them.
+
+Manage form questions, response access and any notification settings in Google Forms. Verify the form is published/accepting responses and opens for your intended audience in a signed-out browser. The supplied link returned a public Google Forms page titled “Contact Yash” during implementation; no response was submitted.
 
 ## 📁 Structure
 

@@ -25,3 +25,8 @@ package-lock.json
 *.njsproj
 *.sln
 *.sw?
+
+# Local configuration; only public placeholders belong in the example.
+.env
+.env.*
+!.env.example

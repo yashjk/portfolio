@@ -13,7 +13,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.4.1",
     "@react-three/drei": "^10",
     "@react-three/fiber": "^9",
     "@vercel/analytics": "^2.0.1",
